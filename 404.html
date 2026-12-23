@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cardinal</title>
+    <script>
+      try {
+        sessionStorage.setItem('cardinal.redirect', location.pathname + location.search + location.hash);
+      } catch (e) {}
+      location.replace('/');
+    </script>
+  </head>
+  <body></body>
+</html>
